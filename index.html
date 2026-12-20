@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="start-screen">
+            <h1>Student Quiz Application</h1>
+            <p>Test your knowledge with this quiz!</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+
+        <div id="quiz-screen" class="hide">
+            <h2 id="question"></h2>
+            <div id="options"></div>
+            <button id="next-btn" class="hide">Next Question</button>
+        </div>
+
+        <div id="result-screen" class="hide">
+            <h2>Quiz Completed!</h2>
+            <p id="score"></p>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
